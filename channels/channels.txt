@@ -1,0 +1,101 @@
+# Inventario de canales
+# Repositorio: ottlat/mov.co
+# Fuente: epg.xml publicado en la rama gh-pages
+# Total de canales: 96
+# tvg-id | tvg-name
+movistar.co.canalcongreso | CANAL CONGRESO
+movistar.co.telepacifico | TELEPACIFICO
+movistar.co.teleantioquia | TELEANTIOQUIA
+movistar.co.nuestratele | NUESTRA TELE
+movistar.co.telecafe | Telecafé
+movistar.co.espn | ESPN
+movistar.co.cartoonito | CARTOONITO
+movistar.co.babytv | BabyTV
+movistar.co.nickjr | Nick Jr
+movistar.co.natgeo | NAT GEO
+movistar.co.historychannel | HISTORY CHANNEL
+movistar.co.tlc | TLC
+movistar.co.discoveryturbo | DISCOVERY TURBO
+movistar.co.adultswim | AdultSwim
+movistar.co.htv | HTV
+movistar.co.bbcworldnews | BBC WORLD NEWS
+movistar.co.ntn24 | NTN24
+movistar.co.eltiempotelevision | El Tiempo Televisión
+movistar.co.cablenoticias | CableNoticias
+movistar.co.espn5 | ESPN 5
+movistar.co.espn2 | ESPN 2
+movistar.co.starchannel | STAR CHANNEL
+movistar.co.lifetime | LIFETIME
+movistar.co.fx | FX
+movistar.co.hbo | HBO
+movistar.co.hbofamilyeste | HBO FAMILY ESTE
+movistar.co.hboxtreme | HBO XTREME
+movistar.co.hbopluseste | HBO PLUS ESTE
+movistar.co.hbo2 | HBO 2
+movistar.co.rcnhd | RCN HD
+movistar.co.discoverykids | Discovery Kids
+movistar.co.cartoonnetwork | Cartoon Network
+movistar.co.nick | Nick
+movistar.co.discoveryhdtheater | DISCOVERY HD THEATER
+movistar.co.discoverychannel | Discovery Channel
+movistar.co.history2 | History 2
+movistar.co.animalplanet | Animal Planet
+movistar.co.idinvestigationdiscovery | ID - Investigation Discovery
+movistar.co.holatv | ¡Hola! TV
+movistar.co.elgourmet | El Gourmet
+movistar.co.foodnetwork | Food Network
+movistar.co.sony | Sony
+movistar.co.axn | AXN
+movistar.co.universaltv | Universal TV
+movistar.co.atresserieshd | ATRES SERIES HD
+movistar.co.tntnovelas | TNT Novelas
+movistar.co.mtv | MTV
+movistar.co.tntseries | TNT Series
+movistar.co.space | Space
+movistar.co.amchd | AMC HD
+movistar.co.goldenhd | GOLDEN HD
+movistar.co.dhehd | DHE HD
+movistar.co.studiouniversal | Studio Universal
+movistar.co.espn3 | ESPN 3
+movistar.co.espn7hd | ESPN 7 HD
+movistar.co.espn6hd | ESPN 6 HD
+movistar.co.winsports | Win Sports
+movistar.co.hbo-lch2685 | HBO
+movistar.co.hbo2-lch2630 | HBO 2
+movistar.co.hbofamily | HBO Family
+movistar.co.hbopop | HBO POP
+movistar.co.hboxtreme-lch2615 | HBO XTREME
+movistar.co.canal1 | Canal 1
+movistar.co.nationalgeographic | National Geographic
+movistar.co.warnerchannel | Warner Channel
+movistar.co.telemundo | Telemundo
+movistar.co.tnt | TNT
+movistar.co.historycoliptv | History Col IPTV
+movistar.co.cinemax | Cinemax
+movistar.co.cinecanal | Cinecanal
+movistar.co.fx-lch3777 | FX
+movistar.co.amc | AMC
+movistar.co.disneychannel | Disney Channel
+movistar.co.cnnespanol | CNN Español
+movistar.co.espn4 | ESPN 4
+movistar.co.comedycentral | Comedy Central
+movistar.co.discoveryhh | Discovery H&H
+movistar.co.eentertainmenttv | E! Entertainment TV
+movistar.co.ae | A&E
+movistar.co.disneyjunior | DISNEY JUNIOR
+movistar.co.discoverytheater | Discovery Theater
+movistar.co.winfutbol | Win+Futbol
+movistar.co.hgtv | HGTV
+movistar.co.pasiones | PASIONES
+movistar.co.televid | TELEVID
+movistar.co.lovenature | Love Nature
+movistar.co.amcseries | AMC SERIES
+movistar.co.rcnnovelas | RCN Novelas
+movistar.co.startvehd | Star TVE HD
+movistar.co.mileniotv | Milenio Tv
+movistar.co.canalzoom | Canal Zoom
+movistar.co.test | "TEST"
+movistar.co.baseballnetwork1 | BaseBall Network 1
+movistar.co.deportivo1 | Deportivo 1
+movistar.co.deportivo2 | Deportivo 2
+movistar.co.sonymovies | Sony Movies
